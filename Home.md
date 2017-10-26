@@ -1,1 +1,1 @@
-see http://wiki.bitplan.com/fritzbox-java-api
+see http://wiki.bitplan.com/index.php/fritzbox-java-api
